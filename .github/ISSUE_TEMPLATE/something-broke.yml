@@ -1,0 +1,23 @@
+name: Something broke
+description: A post does not go out, the preview is wrong, the setup stops somewhere
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please never paste an access token here. The tool leaves it out of everything it prints."
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: What the tool said
+      render: text
+  - type: input
+    id: system
+    attributes:
+      label: System, Node version, your coding agent

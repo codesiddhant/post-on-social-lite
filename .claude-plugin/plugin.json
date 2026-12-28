@@ -1,0 +1,24 @@
+{
+  "name": "post-on-social-lite",
+  "version": "1.0.0",
+  "description": "Post to your own Instagram and Threads from a coding agent: it checks the post, shows it on a phone and sends it through Meta's official API after your yes.",
+  "author": {
+    "name": "Siddhant Gour",
+    "url": "https://www.siddhantgour.com"
+  },
+  "homepage": "https://codesiddhant.github.io/post-on-social-lite/",
+  "repository": "https://github.com/codesiddhant/post-on-social-lite",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instagram",
+    "threads",
+    "instagram-api",
+    "threads-api",
+    "social-media",
+    "post-preview",
+    "safe-zone",
+    "reels",
+    "carousel",
+    "publishing"
+  ]
+}

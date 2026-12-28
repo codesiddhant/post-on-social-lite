@@ -1,0 +1,17 @@
+{
+  "name": "codesiddhant-skills",
+  "owner": {
+    "name": "Siddhant Gour",
+    "url": "https://www.siddhantgour.com"
+  },
+  "metadata": {
+    "description": "Skills for people who make and post things with a coding agent"
+  },
+  "plugins": [
+    {
+      "name": "post-on-social-lite",
+      "source": "./",
+      "description": "Look at a post on a phone, hear what Meta would refuse, and post it to Instagram and Threads through the official API."
+    }
+  ]
+}

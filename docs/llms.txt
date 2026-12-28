@@ -1,0 +1,58 @@
+# Post on Social Lite
+
+> See your post on a phone before it is out: safe zones, cut caption, grid tile, and what Instagram and Threads refuse. No upload. Plus a Claude skill that posts it.
+
+Source: https://github.com/codesiddhant/post-on-social-lite
+The paid big sister, with planned posts, five platforms and the link in a DM: https://www.siddhantgour.com/store/post-on-social
+
+## Install
+
+- In Claude Code, as a plugin: `/plugin marketplace add codesiddhant/post-on-social-lite ; /plugin install post-on-social-lite@codesiddhant-skills`
+- With the skills tool, for Claude Code, Codex, Cursor and others: `npx skills add codesiddhant/post-on-social-lite`
+- By hand, on Mac or Linux: `git clone https://github.com/codesiddhant/post-on-social-lite && cp -R post-on-social-lite/skills/post-on-social-lite ~/.claude/skills/`
+
+## Questions
+
+### What is Post on Social Lite?
+
+A free skill for Claude Code, Codex and other coding agents. It looks at your post, draws it on a phone, tells you what Instagram and Threads would refuse, and sends it to your own account through Meta's official API when you say yes. This page is its first half: it runs in your browser, without the skill.
+
+### Does this page upload my picture?
+
+No. The file is read by your own browser and stays on your computer. The page has no server behind it.
+
+### What is the safe zone of an Instagram reel?
+
+The part no button and no caption covers. On a reel of 1080 x 1920 we keep 230 pixels at the top, 480 at the bottom and 230 on the right free of words and faces. The switch under the phone shows it on your own reel. These are our own working numbers, Instagram publishes none.
+
+### How many characters of an Instagram caption are shown before "more"?
+
+About 125, or everything up to the first line break. A caption may have 2,200 characters and, through the API, 30 hashtags; the app itself allows 5 since December 2025.
+
+### Which picture sizes does Instagram take?
+
+Feed posts from 3:4 to 1.91:1, best 1080 x 1350 or 1080 x 1440. The profile grid cuts every post to 3:4. Through the API only JPEG up to 8 MB. A 9:16 picture is refused as a feed post. Reels are best at 1080 x 1920.
+
+### Can Claude Code post to Instagram?
+
+Yes, with a skill like this one. It uses Meta's official publishing API with an app of your own, so no password goes anywhere and no robot clicks through the website. You need a professional Instagram account (creator or business).
+
+### Do I need a Facebook Page or Meta's app review?
+
+No. The Instagram login of Meta's API works without a Page, and posting to your own account needs no review. Making the small app takes 10 to 20 minutes, once. The skill goes through every click with you.
+
+### Is it allowed to post with a tool?
+
+Yes. Meta offers this API for it, and it is the one the well-known schedulers use. An account may publish 100 posts in 24 hours through it.
+
+### How is it different from Buffer, Later or Hootsuite?
+
+Those are websites with a calendar and a team, paid by the month. Here your own coding agent does the work on your own computer: it looks at the film, writes the words, shows you the post and sends it. If you want a calendar to click in, take one of those; Buffer has a good free plan.
+
+### Does it work with Codex, Antigravity, Cursor or OpenCode?
+
+It is a folder with a SKILL.md, the open format for agent skills, and a tool in plain Node.js. We work with it in Claude Code. If you run it somewhere else, tell us how it went.
+
+### Can it plan posts, answer comments with a link, or post to Facebook, YouTube and TikTok?
+
+That is what the paid big sister does, Post on Social: posts planned for any day and hour, five platforms, and the link in a DM for everybody who comments your word. Paid once, no monthly fee.
