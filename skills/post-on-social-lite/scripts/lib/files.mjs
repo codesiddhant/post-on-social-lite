@@ -23,7 +23,7 @@ export async function load(file) {
   let j; const where = path.resolve(file);
   try { j = JSON.parse(fs.readFileSync(where, "utf8")); } catch (e) { throw new Error(e.code === "ENOENT" ? `There is no ${file}.` : `${file} is not valid JSON: ${e.message}`); }
   const odd = Object.keys(j).filter((k) => !KNOWN.includes(k)); if (odd.length) throw new Error(`${file}: unknown ${odd.map((k) => `"${k}"`).join(", ")}. Known are ${KNOWN.join(", ")}.`);
-  const to = [].concat(j.to ?? ["instagram", "threads"]).map((x) => String(x).toLowerCase()), wrong = to.filter((x) => !["instagram", "threads"].includes(x));
+  const to = [].concat(j.to ?? ([].concat(j.files ?? []).length ? ["instagram", "threads"] : ["threads"])).map((x) => String(x).toLowerCase()), wrong = to.filter((x) => !["instagram", "threads"].includes(x));
   if (wrong.length) throw new Error(`"to": ${wrong.join(", ")}. This free version posts to instagram and threads.`);
   const can = await tools(), base = path.dirname(where), alt = [].concat(j.alt ?? []);
   const one = async (x, i) => {
