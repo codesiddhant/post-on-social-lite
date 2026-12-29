@@ -63,6 +63,7 @@ npx skills add codesiddhant/post-on-social-lite
 | **发布时间** | 你同意的时候 | 任何预定时间，在后台自动发 |
 | **平台** | Instagram、Threads | Instagram、Facebook、YouTube、Threads，TikTok 草稿 |
 | **有人评论“链接”** |  | 自动用私信发送链接，并先看对方是否关注 |
+| **合上笔记本电脑之后** |  | Pro 版在你自己的小服务器上继续工作：帖子被拒会发邮件给你，你可以用手机和它对话 |
 | **价格** | 免费 | 一次付费 |
 
 <p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="../media/button-store.png" width="340" alt="Post on Social"></a></p>

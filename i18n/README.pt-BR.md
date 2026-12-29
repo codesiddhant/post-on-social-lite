@@ -63,6 +63,7 @@ Você precisa do Node.js 18 ou mais novo. Para o primeiro post de verdade, preci
 | **Sai** | quando você diz sim | na hora planejada, em segundo plano |
 | **Onde** | Instagram, Threads | Instagram, Facebook, YouTube, Threads e rascunhos do TikTok |
 | **Alguém comenta "link"** |  | recebe o link por DM, depois de ver se segue você |
+| **Você fecha o notebook** |  | com o plano Pro ele continua em um pequeno servidor seu: manda um e-mail se um post for recusado, e você fala com ele pelo celular |
 | **Preço** | grátis | pagamento único |
 
 <p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="../media/button-store.png" width="340" alt="Post on Social"></a></p>

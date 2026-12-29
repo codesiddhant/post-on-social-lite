@@ -63,6 +63,7 @@ Node.js 18 以上が必要です。最初の投稿の前に、Instagram のプ�
 | **投稿のタイミング** | 「はい」と言ったとき | 予約した時刻にバックグラウンドで |
 | **投稿先** | Instagram、Threads | Instagram、Facebook、YouTube、Threads、TikTok の下書き |
 | **「リンクください」のコメント** |  | フォローを確かめて、DM でリンクを送ります |
+| **ノートパソコンを閉じても** |  | Pro プランなら自分の小さなサーバーで動き続けます。投稿が拒否されたらメールが届き、スマホから話しかけられます |
 | **価格** | 無料 | 一度だけの支払い |
 
 <p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="../media/button-store.png" width="340" alt="Post on Social"></a></p>

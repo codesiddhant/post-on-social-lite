@@ -63,6 +63,7 @@ Il faut Node.js 18 ou plus récent. Pour la première vraie publication, il faut
 | **Publication** | quand vous dites oui | à l'heure prévue, en arrière-plan |
 | **Où** | Instagram, Threads | Instagram, Facebook, YouTube, Threads, brouillons TikTok |
 | **Quelqu'un commente « lien »** |  | il reçoit le lien en message privé, après vérification de l'abonnement |
+| **Vous fermez l'ordinateur** |  | avec l'offre Pro, il continue sur un petit serveur à vous : un e-mail si un post est refusé, et vous lui parlez depuis votre téléphone |
 | **Prix** | gratuit | un seul paiement |
 
 <p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="../media/button-store.png" width="340" alt="Post on Social"></a></p>

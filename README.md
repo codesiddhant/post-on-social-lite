@@ -145,9 +145,10 @@ node post.mjs post  ../examples/post.json --yes
 | **Somebody comments "link"** | | the link goes out in a DM |
 | **Follow check** | | a friendly card first, the link once they follow |
 | **Stories** | | your post as a story card, with a song |
+| **You shut the laptop** | | with the Pro plan it goes on from a small server of your own: it mails you when a post is refused, and you talk to it from your phone |
 | **Price** | free | paid once |
 
-**When is it time for the big one?** The evening you sit there answering "link please" by hand.
+**When is it time for the big one?** The evening you sit there answering "link please" by hand. Or the day your post is due and your laptop is in a bag.
 
 <p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="media/button-store.png" width="340" alt="Get Post on Social"></a></p>
 
@@ -168,6 +169,8 @@ node post.mjs post  ../examples/post.json --yes
 **Does it work with Codex, Antigravity, Cursor, OpenCode or Copilot?** It is a folder with a `SKILL.md`, the open format for agent skills, and a tool in plain Node.js. We work with it in Claude Code. If you run it somewhere else, [tell us how it went](https://github.com/codesiddhant/post-on-social-lite/issues/new?template=something-broke.yml).
 
 **How was it tested?** `node tests/run.mjs` runs 65 checks against a pretend Meta on your own computer, on Node 18 and 22. On 29 December 2026 the real Meta read a photo, a carousel picture, a reel and both kinds of Threads files from the address the tool makes. If your first post stumbles, send us the sentence it printed.
+
+**Does my computer have to stay on?** Lite posts the moment you say yes, so it only has to be on for that minute. The Pro plan of the big one can move to a small Linux server of your own (1 GB of memory is plenty): planned posts, comment links and answers go on there, and you ask it from the Claude app on your phone. What people would see waits for a code from your mail.
 
 **What about X, LinkedIn, Pinterest?** Not here.
 
