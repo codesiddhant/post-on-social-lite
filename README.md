@@ -135,20 +135,37 @@ node post.mjs post  ../examples/post.json --yes
 
 <sub>Read on 29 December 2026 on [buffer.com](https://buffer.com/pricing), [later.com](https://later.com/pricing/), [hootsuite.com](https://www.hootsuite.com/plans) and [manychat.com](https://manychat.com/pricing), all billed for a year. If you want a calendar and a team, take one of them; Buffer's free plan is a good one. Your coding agent has its own price.</sub>
 
-## Lite or the big one?
+## Lite, Creator or Pro?
 
-| | Lite, free | [Post on Social](https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme) |
-|---|---|---|
-| **Goes out** | when you say yes | at any planned hour, in the background |
-| **Where to** | Instagram, Threads | Instagram, Facebook, YouTube, Threads, drafts for TikTok |
-| **Accounts** | one of each | as many as you own |
-| **Somebody comments "link"** | | the link goes out in a DM |
-| **Follow check** | | a friendly card first, the link once they follow |
-| **Stories** | | your post as a story card, with a song |
-| **You shut the laptop** | | with the Pro plan it goes on from a small server of your own: it mails you when a post is refused, and you talk to it from your phone |
-| **Price** | free | paid once |
+Somebody writes your word under a reel. This is what lands in their DMs:
 
-**When is it time for the big one?** The evening you sit there answering "link please" by hand. Or the day your post is due and your laptop is in a bag.
+<p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme#which"><img src="media/three-dms.webp" width="100%" alt="One comment, three DMs. Lite: the link as text. Creator: a card with a button. Pro: a card with a cover of its own for every post"></a></p>
+
+| | Lite, free | [Creator](https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme) | [Pro](https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme) |
+|---|---|---|---|
+| **The DM** | the link as text | a card with a button | a card with a cover of its own for every post |
+| **Who sends it** | you run one line, everybody who asked gets it | it runs by itself, day and night | the same |
+| **Follow check** | | a friendly card first, the link once they follow | the same |
+| **Posts go out** | when you say yes | at any planned hour, in the background | the same |
+| **Where to** | Instagram, Threads | Instagram, Facebook, YouTube, Threads, drafts for TikTok | the same |
+| **Accounts** | one of each | as many as you own | the same |
+| **Stories** | | your post as a story card, with a song | the same |
+| **The DMs nobody planned for** | | | an assistant answers, in your voice, with your own key |
+| **You shut the laptop** | | | it goes on from a small server of your own: it mails you when a post is refused, and you talk to it from your phone |
+| **Price** | free | paid once | paid once |
+
+<sub>The account, the words and the links in the picture are examples. The covers were drawn by the Pro pack itself.</sub>
+
+### How do I send the link with Lite?
+
+```
+node post.mjs link GUIDE https://example.com/guide          who wrote GUIDE under your newest post. Nothing is sent
+node post.mjs link GUIDE https://example.com/guide --yes    each of them gets one DM with the link
+```
+
+Or tell your agent: *"send the guide link to everybody who commented GUIDE"*. At most 50 people in a run, nobody twice, and only within 7 days of the comment: that is Meta's rule. It needs two more permissions than posting, the clicks are in [SETUP.md](skills/post-on-social-lite/references/SETUP.md).
+
+**When is it time for the big one?** The evening a reel takes off and you run that line for the tenth time. Or the day your post is due and your laptop is in a bag.
 
 <p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="media/button-store.png" width="340" alt="Get Post on Social"></a></p>
 
@@ -168,9 +185,9 @@ node post.mjs post  ../examples/post.json --yes
 
 **Does it work with Codex, Antigravity, Cursor, OpenCode or Copilot?** It is a folder with a `SKILL.md`, the open format for agent skills, and a tool in plain Node.js. We work with it in Claude Code. If you run it somewhere else, [tell us how it went](https://github.com/codesiddhant/post-on-social-lite/issues/new?template=something-broke.yml).
 
-**How was it tested?** `node tests/run.mjs` runs 65 checks against a pretend Meta on your own computer, on Node 18 and 22. On 29 December 2026 the real Meta read a photo, a carousel picture, a reel and both kinds of Threads files from the address the tool makes. If your first post stumbles, send us the sentence it printed.
+**How was it tested?** `node tests/run.mjs` runs 79 checks against a pretend Meta on your own computer, on Node 18 and 22. On 29 December 2026 the real Meta read a photo, a carousel picture, a reel and both kinds of Threads files from the address the tool makes. If your first post stumbles, send us the sentence it printed.
 
-**Does my computer have to stay on?** Lite posts the moment you say yes, so it only has to be on for that minute. The Pro plan of the big one can move to a small Linux server of your own (1 GB of memory is plenty): planned posts, comment links and answers go on there, and you ask it from the Claude app on your phone. What people would see waits for a code from your mail.
+**Does my computer have to stay on?** Lite posts, and sends links, the moment you say yes, so it only has to be on for that minute. The Pro plan of the big one can move to a small Linux server of your own (1 GB of memory is plenty): planned posts, comment links and answers go on there, and you ask it from the Claude app on your phone. What people would see waits for a code from your mail.
 
 **What about X, LinkedIn, Pinterest?** Not here.
 

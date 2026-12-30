@@ -1,6 +1,6 @@
 {
   "name": "post-on-social-lite",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Post to your own Instagram and Threads from a coding agent: it checks the post, shows it on a phone and sends it through Meta's official API after your yes.",
   "author": {
     "name": "Siddhant Gour",

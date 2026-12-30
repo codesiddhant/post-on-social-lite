@@ -14,6 +14,12 @@ export async function standIn() {
       if (!(req.headers.authorization || "").startsWith(`Bearer ${token[where]}`)) return no(190, 0, "Invalid OAuth access token");
       if (p === "/me") return say(200, where === "instagram" ? { user_id: "178410001", username: "asha.paints", name: "Asha", account_type: "BUSINESS" } : { id: "9001", username: "asha.paints", name: "Asha" });
       if (/publishing_limit$/.test(p)) return say(200, { data: [{ quota_usage: 3, config: { quota_total: where === "instagram" ? 100 : 250 } }] });
+      if (where === "instagram" && req.method === "GET" && p === "/178410001/media") return say(200, { data: S.feed || [] });
+      if (where === "instagram" && /\/comments$/.test(p)) { if (S.scenario.rights) return no(10, 0, "(#10) Application does not have permission for this action"); const l = S.comments || [], at = Number(q.after || 0), part = l.slice(at, at + 50); return say(200, { data: part, ...(at + 50 < l.length ? { paging: { cursors: { after: String(at + 50) }, next: "more" } } : {}) }); }
+      if (where === "instagram" && req.method === "POST" && p === "/178410001/messages") {
+        const to = JSON.parse(q.recipient).comment_id, text = JSON.parse(q.message).text; if (S.scenario.noLinks) return no(368, 1390008, "The message was identified as spam"); if (S.scenario.stopAfter !== undefined && S.dms.length >= S.scenario.stopAfter) return no(613, 0, "Calls to this api have exceeded the rate limit"); if (to === S.scenario.gone) return no(100, 2534025, "The comment is invalid for a private reply");
+        S.dms.push({ to, text }); return say(200, { recipient_id: `r${to}`, message_id: `m${to}` });
+      }
       if (req.method === "POST" && /\/(media|threads)$/.test(p)) {
         const url = q.image_url || q.video_url, id = String(++n);
         if (q.image_url && where === "instagram" && S.scenario.shape) return no(36003, 2207009, "The submitted image with aspect ratio cannot be published");

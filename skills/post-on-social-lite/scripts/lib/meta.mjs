@@ -32,6 +32,9 @@ async function call(where, method, path, params = {}, token = logins()[where]?.t
   throw new MetaError(plain ? plain(NAME[where]) : `${NAME[where]} said no: ${e.error_user_msg || e.message || `answer ${r.status}`}${e.code ? ` (code ${e.code}${e.error_subcode ? `/${e.error_subcode}` : ""})` : ""}`, { code: e.code, subcode: e.error_subcode, unknown: r.status >= 500 });
 }
 
+/** One call to Instagram, for lib/links.mjs. */
+export const ask = (method, path, params) => call("instagram", method, path, params);
+
 /** Whose login is this? Saves it and returns the name. */
 export async function connect(where, token) {
   secret(token);

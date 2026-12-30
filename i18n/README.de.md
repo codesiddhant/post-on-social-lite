@@ -58,11 +58,13 @@ Du brauchst Node.js 18 oder neuer. Für den ersten echten Beitrag brauchst du ei
 
 ## Lite oder die große Version?
 
+<p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="../media/three-dms.webp" width="100%" alt="Lite, Creator, Pro"></a></p>
+
 |  | Lite, kostenlos | [Post on Social](https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme) |
 |---|---|---|
 | **Geht raus** | wenn du Ja sagst | zur geplanten Zeit, im Hintergrund |
 | **Wohin** | Instagram, Threads | Instagram, Facebook, YouTube, Threads, Entwürfe für TikTok |
-| **Jemand kommentiert „Link“** |  | bekommt den Link per DM, nach einem Blick, ob er dir folgt |
+| **Jemand kommentiert „Link“** | du startest eine Zeile, der Link geht als Text per DM raus | bekommt den Link per DM, nach einem Blick, ob er dir folgt |
 | **Du klappst den Laptop zu** |  | mit dem Pro-Plan läuft es auf einem kleinen eigenen Server weiter: Es schreibt dir eine Mail, wenn ein Beitrag abgelehnt wird, und du sprichst vom Handy aus mit ihm |
 | **Preis** | kostenlos | einmal bezahlt |
 

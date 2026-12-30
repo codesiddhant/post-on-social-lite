@@ -3,7 +3,7 @@
 > See your post on a phone before it is out: safe zones, cut caption, grid tile, and what Instagram and Threads refuse. No upload. Plus a Claude skill that posts it.
 
 Source: https://github.com/codesiddhant/post-on-social-lite
-The paid big sister, with planned posts, five platforms and the link in a DM: https://www.siddhantgour.com/store/post-on-social
+The paid big sister, with planned posts, five platforms and link cards that go out by themselves: https://www.siddhantgour.com/store/post-on-social
 
 ## Install
 
@@ -55,4 +55,4 @@ It is a folder with a SKILL.md, the open format for agent skills, and a tool in 
 
 ### Can it plan posts, answer comments with a link, or post to Facebook, YouTube and TikTok?
 
-That is what the paid big sister does, Post on Social: posts planned for any day and hour, five platforms, and the link in a DM for everybody who comments your word. Paid once, no monthly fee.
+Lite sends the link as text to everybody who commented your word, when you run it. The rest is what the paid big sister does, Post on Social: posts planned for any day and hour, five platforms, and a card with a button in a DM, by itself, day and night. Paid once, no monthly fee.

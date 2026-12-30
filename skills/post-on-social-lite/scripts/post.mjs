@@ -8,6 +8,7 @@ import * as address from "./lib/address.mjs";
 import { ask } from "./lib/door.mjs";
 import { load, prepare, tools } from "./lib/files.mjs";
 import { finger, HOME, logins, out, read, remember, safe, saveLogin, secret, sentBefore, VERSION } from "./lib/home.mjs";
+import { findPost, MOST, send as sendLinks, waiting } from "./lib/links.mjs";
 import { connect, renew, room, still, toInstagram, toThreads } from "./lib/meta.mjs";
 import { write } from "./lib/page.mjs";
 import { check, READ, stops } from "./lib/rules.js";
@@ -20,6 +21,8 @@ const HELP = `Post on Social Lite ${VERSION}: post to Instagram and Threads from
   node post.mjs post FILE.json              the same, and every step that would be taken. Nothing is sent
   node post.mjs post FILE.json --yes        sends it
   node post.mjs connect instagram|threads   opens a page on this computer where you paste your own login
+  node post.mjs link WORD https://... [--post LINK_TO_THE_POST] [--text "Here it is:"] [--yes]
+                                            the link in a DM to everybody who wrote WORD under your newest post. Without --yes: only who that is
   node post.mjs sent                        what went out in the last days, and whether it is still there
   node post.mjs accounts                    who is connected, and how many posts are left today
   node post.mjs forget instagram|threads    deletes the login from this computer
@@ -76,6 +79,18 @@ async function send(file, { yes, again }) {
   if (failed) process.exitCode = 1;
 }
 
+async function link(word, url, { post: ref, text, yes }) {
+  const w = String(word || "").normalize("NFKC").toLowerCase(); if (!/^[\p{L}\p{M}\p{N}]{2,30}$/u.test(w)) throw new Error("Which word? One word, for example: node post.mjs link GUIDE https://example.com/guide");
+  if (!/^https:\/\/\S+\.\S+$/.test(url || "")) throw new Error("Give the link with https:// after the word.");
+  await renew("instagram"); const post = await findPost(ref), { list, late, got, comments } = await waiting(post, w), words = `${text || "Here it is:"} ${url}`, now = list.slice(0, MOST); if (words.length > 900) throw new Error("The message is too long: 900 characters at most.");
+  out(`${post.permalink}\n  ${comments} comments, ${list.length} ${list.length === 1 ? "person" : "people"} wrote ${w.toUpperCase()} and ${list.length === 1 ? "waits" : "wait"} for the link.${got ? ` ${got} had it already.` : ""}${late ? ` ${late} wrote more than 7 days ago: Meta allows no message to them any more.` : ""}`);
+  for (const x of now.slice(0, 5)) out(`    @${x.person}: ${x.text.replace(/\s+/g, " ").slice(0, 60)}`); if (now.length > 5) out(`    and ${now.length - 5} more`);
+  if (!now.length) return; out(`\n  The message: ${words}`);
+  if (!yes) return out(`\nNothing has been sent. After the person's yes: the same line with --yes${list.length > MOST ? ` (${MOST} in one run, run it again for the rest)` : ""}`);
+  out(""); let n = 0; try { n = await sendLinks(post, now, words, (s) => out(`  ${s}`)); } catch (e) { out(`\n${e.done || 0} of ${now.length} sent.`); throw e; }
+  out(`\n${n} of ${now.length} sent.${list.length > MOST ? ` ${list.length - MOST} still wait: run it again.` : ""}`); if (n < now.length) process.exitCode = 1;
+}
+
 async function accounts() {
   const l = logins(); if (!l.instagram && !l.threads) return out(`Nobody is connected yet: ${ME} connect instagram`);
   for (const x of ["instagram", "threads"]) if (l[x]) {
@@ -111,7 +126,8 @@ try {
     const use = async (t) => { if (t.length < 20) throw new Error("That is too short for an access token."); secret(t); return (await connect(x, t)).username; };
     if (from) { const t = fs.readFileSync(path.resolve(from), "utf8").trim(); out(`${NAME[x]} @${await use(t)} is connected. Delete ${from} now.`); }
     else out(`${NAME[x]} @${await ask(x, use, (url) => out(`A page opens on this computer. Paste your login there, not into the chat:\n  ${url}`))} is connected.`);
-  } else if (cmd === "accounts") await accounts();
+  } else if (cmd === "link") { const [w, u] = rest.filter((x, i) => !x.startsWith("--") && !["--post", "--text"].includes(rest[i - 1])); await link(w, u, { post: value("post"), text: value("text"), yes: flag("yes") }); }
+  else if (cmd === "accounts") await accounts();
   else if (cmd === "sent") await sent();
   else if (cmd === "forget") { const x = place(); saveLogin(x, null); out(`${NAME[x]} is forgotten on this computer. To take the access away at Meta too: Instagram or Threads, Settings, Website permissions.`); }
   else if (cmd === "doctor") await doctor();

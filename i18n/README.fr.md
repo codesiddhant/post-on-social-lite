@@ -58,11 +58,13 @@ Il faut Node.js 18 ou plus récent. Pour la première vraie publication, il faut
 
 ## Lite ou la grande version ?
 
+<p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="../media/three-dms.webp" width="100%" alt="Lite, Creator, Pro"></a></p>
+
 |  | Lite, gratuit | [Post on Social](https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme) |
 |---|---|---|
 | **Publication** | quand vous dites oui | à l'heure prévue, en arrière-plan |
 | **Où** | Instagram, Threads | Instagram, Facebook, YouTube, Threads, brouillons TikTok |
-| **Quelqu'un commente « lien »** |  | il reçoit le lien en message privé, après vérification de l'abonnement |
+| **Quelqu'un commente « lien »** | vous lancez une ligne, le lien part en texte par message privé | il reçoit le lien en message privé, après vérification de l'abonnement |
 | **Vous fermez l'ordinateur** |  | avec l'offre Pro, il continue sur un petit serveur à vous : un e-mail si un post est refusé, et vous lui parlez depuis votre téléphone |
 | **Prix** | gratuit | un seul paiement |
 

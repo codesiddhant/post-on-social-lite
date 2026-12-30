@@ -20,9 +20,19 @@ Meta lets nobody post through its API without an app. You make a small one for y
 
 1. In the app: Use cases, the Instagram one, **Customize**, then **API setup with Instagram login**.
 2. Under **Generate access tokens** press **Add account** and sign in to your Instagram. If it asks for a tester first: App roles, Roles, add your Instagram name as **Instagram tester**, and accept in Instagram under Settings, Website permissions, Apps and websites, Tester invites.
-3. Allow **basic access** and **content publishing** (`instagram_business_basic`, `instagram_business_content_publish`). Nothing else is needed here.
+3. Allow **basic access** and **content publishing** (`instagram_business_basic`, `instagram_business_content_publish`). Nothing else is needed for posting.
 4. Press **Generate token** and copy it.
 5. `node post.mjs connect instagram` opens a page on your own computer. Paste it there, press Connect.
+
+### The link in a DM
+
+`node post.mjs link WORD https://...` sends the link to people who wrote a word under your post. For that your login needs two more permissions:
+
+1. Same place, **API setup with Instagram login**: also allow **manage comments** and **manage messages** (`instagram_business_manage_comments`, `instagram_business_manage_messages`), then **Generate token** again and connect again with the new one.
+2. In the Instagram app: Settings, Messages and story replies, Message controls, **Connected tools: Allow access to messages** on.
+3. At the top of the app's dashboard switch it from **Development** to **Live** (it needs the privacy address from step 1.3). In Development, Meta lets you write only to people with a role in your app.
+
+For your own account that is all: no review.
 
 ## 3. Threads
 

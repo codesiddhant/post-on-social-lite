@@ -58,11 +58,13 @@ Node.js 18 이상이 필요합니다. 첫 게시물을 올리기 전에 Instagra
 
 ## Lite와 유료판
 
+<p align="center"><a href="https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme"><img src="../media/three-dms.webp" width="100%" alt="Lite, Creator, Pro"></a></p>
+
 |  | Lite, 무료 | [Post on Social](https://www.siddhantgour.com/store/post-on-social?utm_source=github&utm_medium=readme) |
 |---|---|---|
 | **올라가는 때** | 허락하는 순간 | 예약한 시간에 백그라운드로 |
 | **올리는 곳** | Instagram, Threads | Instagram, Facebook, YouTube, Threads, TikTok 초안 |
-| **누가 “링크”라고 댓글을 달면** |  | 팔로우를 확인하고 DM으로 링크를 보냅니다 |
+| **누가 “링크”라고 댓글을 달면** | 명령 한 줄을 실행하면 링크가 글자 그대로 DM으로 갑니다 | 팔로우를 확인하고 DM으로 링크를 보냅니다 |
 | **노트북을 닫으면** |  | Pro 플랜은 내 작은 서버에서 계속 일합니다. 게시물이 거부되면 메일이 오고, 휴대폰으로 말을 걸 수 있습니다 |
 | **가격** | 무료 | 한 번만 결제 |
 
